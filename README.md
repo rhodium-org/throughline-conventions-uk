@@ -9,6 +9,23 @@ This repository holds no application code. It is a directory of small YAML items
 permanent UIDs, validated by `tl check`. Consumers import it under a namespace and
 reference its rules as `conventions:SR-0004` or its conventions as `conventions:UR-0002`.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking a rule:** find its topic (`attrs.source_ref`) in [GOV.UK style
+  guide](https://www.gov.uk/guidance/style-guide).
+- **Sharing your copy:** the text is Crown copyright, under the Open Government Licence
+  v3.0. Keep the acknowledgement in [NOTICE](NOTICE).
+
 ## One orthogonal axis, on purpose
 
 This source is **only** the surface-conventions axis for **one dialect** — British
